@@ -49,9 +49,6 @@ button, input, textarea, select {
 .navbar a:hover {
     color: #98c1d9;
 }
-.navbar a:hover {
-    color: #98c1d9;
-}
 
 /* Home section */
 .hero {
@@ -128,7 +125,6 @@ button, input, textarea, select {
 
     /* Hover animation */
     transition: all 0.3s ease;
-    cursor: pointer;
 }
 
 /* Mouse hover effect */
@@ -193,11 +189,6 @@ button, input, textarea, select {
 .director-content p {
     margin-bottom: 20px;
 }
-
-
-
-
-
 /* Footer */
 footer {
     background: #1d3557;
