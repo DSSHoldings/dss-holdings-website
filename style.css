@@ -1,0 +1,242 @@
+
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Aptos','Segoe UI',Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6,
+button, input, textarea, select {
+    font-family: inherit;
+}
+
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #1d3557;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #98c1d9;
+}
+.navbar a:hover {
+    color: #98c1d9;
+}
+
+/* Home section */
+.hero {
+    min-height: 450px;
+    background: #3d5a80;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 650px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #98c1d9;
+    color: #1d3557;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* About section */
+.about {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Services */
+.services {
+    padding: 70px 8%;
+    background: #f1f5f9;
+    text-align: center;
+}
+
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+
+.service-card {
+    background: white;
+    padding: 30px;
+    width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+    /* Hover animation */
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Mouse hover effect */
+.service-card:hover {
+    transform: translateY(-10px);
+    background: #1d3557;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Change heading colour on hover */
+.service-card:hover h3 {
+    color: #98c1d9;
+}
+
+.service-card h3 {
+    color: #1d3557;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+.contact {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+
+/* Director Page */
+
+.director {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 10%;
+    background: #f1f5f9;
+}
+
+.director-content {
+    max-width: 750px;
+    text-align: center;
+}
+
+.director-label {
+    color: #3d5a80;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.director-content h1 {
+    font-size: 48px;
+    color: #1d3557;
+    margin-bottom: 10px;
+}
+
+.director-content h3 {
+    color: #3d5a80;
+    margin-bottom: 25px;
+}
+
+.director-content p {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+/* Footer */
+footer {
+    background: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+}
+
+
+/* Company Logo */
+
+.logo img {
+    width: 280px;
+    height: auto;
+    display: block;
+    background: white;
+    padding: 5px;
+    border-radius: 5px;
+}
