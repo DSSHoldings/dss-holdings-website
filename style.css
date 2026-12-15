@@ -231,3 +231,103 @@ footer {
     padding: 5px;
     border-radius: 5px;
 }
+
+/* Service Icons */
+.service-icon {
+    font-size: 42px;
+    color: #00AEEF;
+    margin-bottom: 20px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+/* Service Card Typography */
+.service-card h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.service-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Icon Hover Effect */
+.service-card:hover .service-icon {
+    transform: translateY(-5px);
+}
+
+.company-intro  {
+    font-size: 23px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+
+.hero-content p{
+
+     font-size: 23px;
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+.animated-text {
+    font-size: 22px;
+    line-height: 1.7;
+    font-weight: 400;
+
+    opacity: 0;
+    transform: translateY(25px);
+
+    animation: fadeUp 10s ease-in-out infinite;
+    animation-delay: 1s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    25% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    70% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+}
+.animated-button {
+    background-color: #1D3557;
+    color: #FFFFFF;
+    padding: 14px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+
+    animation: buttonColorChange 5s ease-in-out infinite;
+    transition: transform 10s ease;
+}
+
+@keyframes buttonColorChange {
+    0%, 100% {
+        background-color: #1D3557;
+    }
+
+    50% {
+        background-color: #00AEEF;
+    }
+}
+
+.animated-button:hover {
+    transform: translateY(-3px);
+}
